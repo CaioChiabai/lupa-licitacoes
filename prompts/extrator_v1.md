@@ -1,0 +1,1 @@
+Extraia os dados do aviso de licitação.
