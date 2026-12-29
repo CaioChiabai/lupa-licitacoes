@@ -1,0 +1,74 @@
+[
+  {
+    "orgao": "Instituto Fictício de Pesquisas Costeiras",
+    "numero": "90012/2027",
+    "modalidade": "pregão",
+    "objeto": "Contratação de serviços contínuos de manutenção de aparelhos de ar-condicionado, com fornecimento de peças",
+    "uf": "ES",
+    "data_abertura": "2027-01-25",
+    "valor_estimado": null
+  },
+  {
+    "orgao": "Fundação Fictícia de Ensino do Cerrado",
+    "numero": "3/2027",
+    "modalidade": "concorrência",
+    "objeto": "Construção de bloco de laboratórios com 1.200 m² no campus sede",
+    "uf": "GO",
+    "data_abertura": "2027-02-26",
+    "valor_estimado": 4850000.0
+  },
+  {
+    "orgao": "Agência Fictícia de Transportes Fluviais",
+    "numero": "90007/2027",
+    "modalidade": "pregão",
+    "objeto": "Aquisição de coletes salva-vidas e boias para as embarcações da agência",
+    "uf": null,
+    "data_abertura": null,
+    "valor_estimado": null
+  },
+  {
+    "orgao": "Ministério da Educação/Fundação Universidade do Amazonas",
+    "numero": "90005/2026",
+    "modalidade": "pregão",
+    "objeto": "Aquisição de estações de trabalho (desktops), equipamentos móveis (notebooks) e monitores sobressalentes.",
+    "uf": "AM",
+    "data_abertura": "2026-03-05",
+    "valor_estimado": null
+  },
+  {
+    "orgao": "CONSELHO REGIONAL DE MEDICINA DO ESTADO DE SÃO PAULO",
+    "numero": "90022/2024",
+    "modalidade": "pregão",
+    "objeto": "Contratação de empresa de engenharia para prestação de serviços técnico-profissionais para elaboração de projetos básico e executivo para futura construção de estúdio audiovisual do Cremesp",
+    "uf": "SP",
+    "data_abertura": null,
+    "valor_estimado": null
+  },
+  {
+    "orgao": "CONSELHO REGIONAL DE MEDICINA DO ESTADO DO PIAUÍ",
+    "numero": "90002/2024",
+    "modalidade": "pregão",
+    "objeto": "Contratação de empresa especializada para a prestação de serviços de assistência à saúde com a finalidade de disponibilizar plano de assistência médica, clínica, hospitalar, métodos complementares de diagnósticos, tratamentos e serviços auxiliares",
+    "uf": "PI",
+    "data_abertura": null,
+    "valor_estimado": null
+  },
+  {
+    "orgao": "Prefeitura Municipal de Alto Paraíso",
+    "numero": "3/2025",
+    "modalidade": "concorrência",
+    "objeto": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA NO RAMO DE CONSTRUÇÃO CIVÍL PARA CONSTRUÇÃO DO AUDITÓRIO NA E.M.E.I.F ROGÉRIO DA SILVA GONÇALVES",
+    "uf": "RO",
+    "data_abertura": "2025-04-30",
+    "valor_estimado": 719716.3
+  },
+  {
+    "orgao": "SECRETARIA DE ESTADO DA SAÚDE",
+    "numero": "93/2024",
+    "modalidade": "pregão",
+    "objeto": "A aquisição de veículos para transporte de imunobiológicos (vacinas), destinados à SES-GO",
+    "uf": "GO",
+    "data_abertura": "2024-10-23",
+    "valor_estimado": 7598597.77
+  }
+]

@@ -1,0 +1,10 @@
+{
+  "01": {"numero": "90012/2027", "modalidade": "pregão", "uf": "ES", "data_abertura": "2027-01-25", "valor_estimado": null},
+  "02": {"numero": "3/2027", "modalidade": "concorrência", "uf": "GO", "data_abertura": "2027-02-26", "valor_estimado": 4850000},
+  "03": {"numero": "90007/2027", "modalidade": "pregão", "uf": null, "data_abertura": null, "valor_estimado": null},
+  "04": {"numero": "90005/2026", "modalidade": "pregão", "uf": "AM", "data_abertura": "2026-03-05", "valor_estimado":  null},
+  "05": {"numero": "90022/2024", "modalidade": "pregão", "uf": "SP", "data_abertura": null, "valor_estimado":  null},
+  "06": {"numero": "90002/2024", "modalidade": "pregão", "uf": "PI", "data_abertura": null, "valor_estimado":  null},
+  "07": {"numero": "3/2025", "modalidade": "concorrência", "uf": "RO", "data_abertura": "2025-04-30", "valor_estimado":  719716.30},
+  "08": {"numero": "93/2024", "modalidade": "pregão", "uf": "GO", "data_abertura": "2024-10-23", "valor_estimado":  7598597.77}
+}
